@@ -81,7 +81,7 @@ If any other format is required, the output can easily be altered in the body of
 
 ## GUI <a name="gui"/></a>
 
-![[images/app_gui.png]]
+[[images/app_gui.png]]
 
 Above is the graphical user interface of the test generator. 
 
@@ -110,12 +110,12 @@ It will most likely result in either of these cases/scenarios with corresponding
 
 The large field with 3 tabs contains: 
 
-* **Output**
+***Output**
   Prints error messages if they are caught by the try/catch statement
   Prints feedback if tests are successfully generated, and information about the path of the text file and which variables were excluded.
 
 
-* **Exclude**
+***Exclude**
   An editable text field for manually excluding variables.
   Requires user to write down variable names in the following form: 
   Note: case sensitive and maximum one variable name per line:
