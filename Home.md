@@ -8,7 +8,8 @@
 3.  [GUI](#gui)
 4.  [Example use](#exampleuse)
 5.  [Customizing Print](#customizingprint)
-6.  [Contributions and License](#contributionsandlicense)
+6.  [All-in-one test script](#allinonetestscript)
+7.  [Contributions and License](#contributionsandlicense)
 
 ## Overview <a name="overview"/></a>
 
@@ -379,6 +380,14 @@ assessVariableEqual('areaCircle',referenceVariables.areaCircle)
 ---------- CUSTOMIZE HERE ----------
 ```
 
-## Contributions and License <a name="contributionsandlicense"/></a>
+## All-in-one script
+An alternative to the graphical app described above, it is possible to 
+autogenerate a sequence of tests for all variables contained inside a
+single Matlab Grader assessment test.
+Simply copy and paste the code inside the
+script \Functions\all_in_one.m to a Matlab Grader test window under
+the Matlab Code option.
 
-This application was developed by a student named [Sivert Løken](https://github.com/sivertl) in the [Cyber-Physical Systems Laboratory](https://www.ntnu.no/blogger/cpslab/) at the [Norwegian University of Science and Technology](https://www.ntnu.no) in Ålesund, Norway, as part of an educational project funded by [Excited](https://www.ntnu.edu/excited), a Norwegian Centre for Excellent IT Education. Anyone is free to use this code as per the [MIT License](https://github.com/NTNU-IE-IIR/matlab-grader-test-generator/blob/master/LICENSE). 
+## Contributions and License <a name="contributionsandlicense"/></a>
+The idea for this project stems from [Robin T. Bye](http://www.robinbye.com), who developed the first versions of the all-in-one script.
+The all-in-one script and the graphical application was developed by a student named [Sivert Løken](https://github.com/sivertl) under supervision by Robin T. Bye, head of the [Cyber-Physical Systems Laboratory](https://www.ntnu.no/blogger/cpslab/) at the [Norwegian University of Science and Technology](https://www.ntnu.no) in Ålesund, Norway, as part of an educational project funded by [Excited](https://www.ntnu.edu/excited), a Norwegian Centre for Excellent IT Education. Anyone is free to use this code as per the [MIT License](https://github.com/NTNU-IE-IIR/matlab-grader-test-generator/blob/master/LICENSE). 
